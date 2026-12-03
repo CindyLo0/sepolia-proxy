@@ -1,0 +1,15 @@
+node_modules
+worker
+.pdf-tools
+.env
+*.log
+.git
+.gitignore
+.github
+cloudflared.exe
+*.zip
+*.pdf
+*.md
+make_pdf.py
+fly.toml
+chrome-extension

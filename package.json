@@ -1,0 +1,24 @@
+{
+  "name": "sepolia-x402-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Sepolia JSON-RPC proxy that pays for QuickNode x402 access and exposes http://localhost:8545",
+  "scripts": {
+    "setup": "node setup.js",
+    "balance": "node balance.js",
+    "wallet": "node wallet.js",
+    "start": "node proxy.js"
+  },
+  "dependencies": {
+    "@quicknode/x402": "^0.1.3",
+    "dotenv": "^16.4.5",
+    "viem": "^2.44.0"
+  },
+  "overrides": {
+    "@x402/extensions": "2.3.1",
+    "@x402/core": "2.3.1",
+    "@x402/evm": "2.3.0",
+    "@x402/svm": "2.6.0"
+  }
+}
